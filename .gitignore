@@ -46,7 +46,6 @@ env.bak/
 venv.bak/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -56,19 +55,13 @@ venv.bak/
 # Project specific
 backend/__pycache__/
 backend/*.pyc
-.env*
 *.env
-.env.local
-.env.production
-.env.test
 .env.local.local
 .env.testing
-.env.staging
-.env.development
 *.log
 /backend/.env
 *.env
-
+notes.txt
 
 # Distribution / packaging
 .Python
@@ -153,7 +146,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -180,7 +172,6 @@ dmypy.json
 .pyre/
 
 # IDE
-.vscode
 .idea
 
 # OS generated files
@@ -191,3 +182,5 @@ dmypy.json
 .Trashes
 ehthumbs.db
 Thumbs.db
+config.bat
+node_modules
